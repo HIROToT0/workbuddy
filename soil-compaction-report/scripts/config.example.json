@@ -1,0 +1,19 @@
+{
+  "ledger": "C:/Users/bonbo/WorkBuddy/2026-11-24-08-27-31/7-9受理委托单台账.xlsx",
+  "out_root": "C:/Users/bonbo/Desktop/大亚湾土工报告",
+  "folder": "3746--徐陈",
+  "tag": "20261127",
+  "backup": true,
+  "make_report": true,
+  "seed_base": 20260000,
+  "params": {
+    "tube_id": "TK-HZ-051",
+    "cone_sand": 695,
+    "sand_density": 1.38,
+    "report_id": "DWYTJ202600000049",
+    "max_dry": 1.86,
+    "best_water": 12.2,
+    "w_lo": 9.0,
+    "w_hi": 14.0
+  }
+}
